@@ -3,15 +3,15 @@
 class Xq < Formula
   desc "Build queue and simulator lender for xcodebuild on one Mac"
   homepage "https://github.com/freddi-kit/xq"
-  url "https://github.com/freddi-kit/xq/releases/download/v0.5.0/xq-0.5.0-macos-arm64.tar.gz"
-  version "0.5.0"
-  sha256 "9c182745b792e777d29b92348f550aaed6d104aff1eb3131fe655289b1c98a80"
+  url "https://github.com/freddi-kit/xq/releases/download/v0.6.0/xq-0.6.0-macos-arm64.tar.gz"
+  version "0.6.0"
+  sha256 "0110f97663d31cc41e08fed903857654f7dd8def2429ce140b375ef237bd93db"
   license "MIT"
 
   # Poured as a bottle, so installing needs no compiler; the binaries need Apple silicon and macOS 14 or later
   bottle do
-    root_url "https://github.com/freddi-kit/xq/releases/download/v0.5.0"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma: "6b2461a9d347bd98338eb378d17ea479284c7b44f833e189922c6cc7cfb76900"
+    root_url "https://github.com/freddi-kit/xq/releases/download/v0.6.0"
+    sha256 cellar: :any_skip_relocation, arm64_sonoma: "f8237f1a438441bebbf99010747e5318be148b25a925348e0cdd89aa1a95256a"
   end
   depends_on arch: :arm64
   depends_on macos: :sonoma
